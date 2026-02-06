@@ -1,0 +1,17 @@
+.row{
+    padding-top: 30px;
+    padding-bottom: 15px;
+    border-radius: 15px;
+}
+.bg{
+    background-color: grey
+}
+.hela{
+    background-color: lightgreen;
+}
+.greenbg{
+    background-color: rgb(12, 218, 12);
+}
+.pinkbg{
+    background-color: pink;
+}
